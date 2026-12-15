@@ -1,5 +1,134 @@
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ju-Bin Choi</title>
+    <meta
+      name="description"
+      content="Ju-Bin Choi — building agents, models, and systems at UIUC."
+    />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
 
-{% include {{ site.theme-home }} %}
+    <header class="hero">
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="routes" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="route" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1a6b6b" stop-opacity="0.55" />
+              <stop offset="100%" stop-color="#0b3d4a" stop-opacity="0.15" />
+            </linearGradient>
+          </defs>
+          <path class="route r1" d="M-40 620 C 180 480, 320 700, 520 420 S 820 180, 1240 260" />
+          <path class="route r2" d="M-20 180 C 220 260, 380 40, 620 220 S 920 520, 1240 380" />
+          <path class="route r3" d="M 80 780 C 300 560, 480 640, 700 480 S 980 300, 1180 560" />
+          <circle class="node n1" cx="520" cy="420" r="5" />
+          <circle class="node n2" cx="700" cy="480" r="5" />
+          <circle class="node n3" cx="620" cy="220" r="4" />
+        </svg>
+      </div>
+
+      <div class="hero-copy">
+        <p class="brand">Ju-Bin Choi</p>
+        <h1>Agents, models, and systems that decide under uncertainty.</h1>
+        <p class="lede">
+          CS student at UIUC. Recent work spans agent benchmarks, fault localization,
+          spoken coaching, and flight delay prediction.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#work">See projects</a>
+          <a class="btn ghost" href="https://github.com/jubinc0911" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="work" class="work">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <p>Five projects from recent courses and research collaborations.</p>
+        </div>
+
+        <ul class="project-list">
+          <li>
+            <a href="https://github.com/jubinc0911/ReturnOps" target="_blank" rel="noopener">
+              <span class="proj-name">ReturnOps</span>
+              <span class="proj-blurb">
+                Agent benchmark and ReAct baselines for a simulated retail returns
+                back office — exact ledger grading, tool-using tickets.
+              </span>
+              <span class="proj-meta">CS 498 · Bench + Agent</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/TraceCompass" target="_blank" rel="noopener">
+              <span class="proj-name">TraceCompass</span>
+              <span class="proj-blurb">
+                Stack-trace–augmented fault localization on SWE-bench: generate
+                fail-to-pass tests, capture execution traces, boost KGCompass recall.
+              </span>
+              <span class="proj-meta">CS 598 · Automated repair</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/DialogCoach" target="_blank" rel="noopener">
+              <span class="proj-name">DialogCoach</span>
+              <span class="proj-blurb">
+                Spoken communication coach with ASR, delivery metrics, and a
+                two-stage LLM judge/improvement loop for interview scenarios.
+              </span>
+              <span class="proj-meta">CS 568 · HCI + ML</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/ConnectSafe" target="_blank" rel="noopener">
+              <span class="proj-name">ConnectSafe</span>
+              <span class="proj-blurb">
+                Flight connection risk app on historical delays and minimum
+                connection times — lookup, trip CRUD, and missed-connection queries.
+              </span>
+              <span class="proj-meta">CS 411 · Databases</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/FlightCast" target="_blank" rel="noopener">
+              <span class="proj-name">FlightCast</span>
+              <span class="proj-blurb">
+                U.S. domestic arrival-delay prediction from pre-departure features;
+                LightGBM Huber beats linear baselines on 2026 holdout.
+              </span>
+              <span class="proj-meta">CS 441 · Applied ML</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>Open to research, internships, and collaboration.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:jubinc2@illinois.edu">jubinc2@illinois.edu</a>
+          <a href="https://github.com/jubinc0911" target="_blank" rel="noopener">github.com/jubinc0911</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <span>© <span id="year"></span> Ju-Bin Choi</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,7 +1,4 @@
-# Created by .ignore support plugin (hsz.mobi)
-
+.DS_Store
 .idea/
-*.iml
-_site/
-.sass-cache/
-.jekyll-cache/
+.vscode/
+*.log

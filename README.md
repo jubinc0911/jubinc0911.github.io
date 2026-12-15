@@ -1,7 +1,5 @@
-# Technical Portfolio
+# jubinc0911.github.io
 
-This repository hosts a technical portfolio built using [TechFolio](http://techfolios.github.io). 
+Personal portfolio for [Ju-Bin Choi](https://jubinc0911.github.io/).
 
-See the quick start guide for instructions on how to tailor the template to your own needs.
-
-
+Static one-pager. Edit `index.html` / `styles.css` and push to `master`.
