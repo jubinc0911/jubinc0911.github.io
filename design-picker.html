@@ -33,7 +33,16 @@
         margin: 0 0 0.4rem;
         letter-spacing: -0.03em;
       }
-      .intro { color: var(--muted); max-width: 40rem; margin: 0 0 1.75rem; }
+      h2 {
+        font-family: "Outfit", sans-serif;
+        font-size: 1rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 2rem 0 0.85rem;
+        font-weight: 700;
+      }
+      .intro { color: var(--muted); max-width: 42rem; margin: 0 0 0.5rem; }
       .grid {
         display: grid;
         grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -52,6 +61,10 @@
         border-color: #1a6b6b;
         transform: translateY(-2px);
       }
+      a.card.featured {
+        border-color: rgba(11, 61, 74, 0.35);
+        background: rgba(255,255,255,0.92);
+      }
       .key {
         font-family: "Outfit", sans-serif;
         font-weight: 700;
@@ -64,22 +77,11 @@
       .title {
         font-family: "Outfit", sans-serif;
         font-weight: 700;
-        font-size: 1.25rem;
+        font-size: 1.2rem;
         letter-spacing: -0.02em;
         margin-bottom: 0.4rem;
       }
       .desc { color: var(--muted); font-size: 0.92rem; }
-      .swatch {
-        display: flex;
-        gap: 0.35rem;
-        margin: 0.85rem 0 0.35rem;
-      }
-      .swatch i {
-        width: 1.1rem;
-        height: 1.1rem;
-        display: block;
-        border-radius: 2px;
-      }
       .note {
         margin-top: 1.75rem;
         color: var(--muted);
@@ -90,54 +92,61 @@
   </head>
   <body>
     <div class="wrap">
-      <h1>Full-page design options</h1>
+      <h1>Design picker</h1>
       <p class="intro">
-        이름 폰트는 전부 <strong>Outfit (E)</strong> 기준. 레이아웃·색·히어로만 다른 네 버전이야.
-        카드 눌러 전체 페이지 보고, 채팅에 <strong>A / B / C / D</strong> 중 하나 보내줘.
+        이름 폰트는 전부 Outfit. 아래 <strong>구조 버전</strong>이 레이아웃 자체가 다른 옵션이야.
+        (A–D는 같은 뼈대에 색/톤만 다른 테마.)
       </p>
+
+      <h2>구조가 다른 버전</h2>
+      <div class="grid">
+        <a class="card featured" href="designs/e.html">
+          <div class="key">E · Split</div>
+          <div class="title">고정 브랜드 패널</div>
+          <div class="desc">왼쪽 sticky 브랜드 + 오른쪽에서만 프로젝트가 스크롤.</div>
+        </a>
+        <a class="card featured" href="designs/f.html">
+          <div class="key">F · Chapters</div>
+          <div class="title">커버 → 챕터</div>
+          <div class="desc">첫 화면은 포스터형 이름. 프로젝트마다 거의 풀스크린 섹션.</div>
+        </a>
+        <a class="card featured" href="designs/g.html">
+          <div class="key">G · Poster</div>
+          <div class="title">중앙 타입 컬럼</div>
+          <div class="desc">좁은 가운데 정렬. 큰 이름 인덱스 + 짧은 설명 목록.</div>
+        </a>
+        <a class="card featured" href="designs/h.html">
+          <div class="key">H · Zigzag</div>
+          <div class="title">좌우 교차</div>
+          <div class="desc">히어로 상단 브랜드 + 프로젝트가 왼쪽/오른쪽 번갈아.</div>
+        </a>
+      </div>
+
+      <h2>테마만 다른 버전 (참고)</h2>
       <div class="grid">
         <a class="card" href="designs/a.html">
           <div class="key">A · Atlas</div>
           <div class="title">Route mist</div>
-          <div class="desc">지금 라이브와 같은 구조. 경로 SVG + 틸 톤. 본 사이트 기본.</div>
-          <div class="swatch">
-            <i style="background:#eef2f4"></i>
-            <i style="background:#1a6b6b"></i>
-            <i style="background:#0b3d4a"></i>
-          </div>
+          <div class="desc">현재 라이브와 같은 단일 컬럼 + 경로 SVG.</div>
         </a>
         <a class="card" href="designs/b.html">
           <div class="key">B · Blueprint</div>
           <div class="title">Technical grid</div>
-          <div class="desc">블루프린트 그리드 + 원호. 번호 매긴 프로젝트 리스트.</div>
-          <div class="swatch">
-            <i style="background:#e7eef6"></i>
-            <i style="background:#2a5f9e"></i>
-            <i style="background:#163a66"></i>
-          </div>
+          <div class="desc">그리드 배경 + 번호 리스트.</div>
         </a>
         <a class="card" href="designs/c.html">
           <div class="key">C · Signal</div>
           <div class="title">Forest band</div>
-          <div class="desc">왼쪽 세로 밴드 + 여백. 호버 시 살짝 밀리는 리스트.</div>
-          <div class="swatch">
-            <i style="background:#eef3ef"></i>
-            <i style="background:#2f6b52"></i>
-            <i style="background:#1c3d32"></i>
-          </div>
+          <div class="desc">왼쪽 세로 밴드.</div>
         </a>
         <a class="card" href="designs/d.html">
           <div class="key">D · Horizon</div>
           <div class="title">Layered sky</div>
-          <div class="desc">지평선 레이어 히어로. 이름 더 크게, 프로젝트는 세로 스택.</div>
-          <div class="swatch">
-            <i style="background:#d8e3ec"></i>
-            <i style="background:#f2f4f6"></i>
-            <i style="background:#4a6b3a"></i>
-          </div>
+          <div class="desc">지평선 레이어 히어로.</div>
         </a>
       </div>
-      <p class="note">고른 뒤 채팅에 <code>A</code>~<code>D</code>만 보내면 그걸 홈(<code>/</code>)에 올릴게.</p>
+
+      <p class="note">구조 위주면 <code>E</code>~<code>H</code>, 테마면 <code>A</code>~<code>D</code>. 알파벳만 보내면 홈에 적용할게.</p>
     </div>
   </body>
 </html>

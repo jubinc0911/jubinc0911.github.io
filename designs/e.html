@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ju-Bin Choi · Design E</title>
+    <link rel="icon" href="../favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="e.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="brand-pane">
+        <div class="brand-pane-inner">
+          <p class="brand">Ju-Bin Choi</p>
+          <h1>Agents, models, and systems that decide under uncertainty.</h1>
+          <p class="lede">
+            CS student at UIUC. Recent work spans agent benchmarks, fault localization,
+            spoken coaching, and flight delay prediction.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#work">See projects</a>
+            <a class="btn ghost" href="https://github.com/jubinc0911" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <div class="pane-contact">
+            <a href="mailto:jubinc2@illinois.edu">jubinc2@illinois.edu</a>
+          </div>
+        </div>
+        <div class="pane-wash" aria-hidden="true"></div>
+      </aside>
+
+      <main id="work" class="work-pane">
+        <p class="pane-label">Selected work</p>
+        <ul class="stack">
+          <li>
+            <a href="https://github.com/jubinc0911/ReturnOps" target="_blank" rel="noopener">
+              <span class="proj-name">ReturnOps</span>
+              <span class="proj-blurb">Agent benchmark and ReAct baselines for a simulated retail returns back office — exact ledger grading, tool-using tickets.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/TraceCompass" target="_blank" rel="noopener">
+              <span class="proj-name">TraceCompass</span>
+              <span class="proj-blurb">Stack-trace–augmented fault localization on SWE-bench: generate fail-to-pass tests, capture execution traces, boost KGCompass recall.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/DialogCoach" target="_blank" rel="noopener">
+              <span class="proj-name">DialogCoach</span>
+              <span class="proj-blurb">Spoken communication coach with ASR, delivery metrics, and a two-stage LLM judge/improvement loop for interview scenarios.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/ConnectSafe" target="_blank" rel="noopener">
+              <span class="proj-name">ConnectSafe</span>
+              <span class="proj-blurb">Flight connection risk app on historical delays and minimum connection times — lookup, trip CRUD, and missed-connection queries.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/FlightCast" target="_blank" rel="noopener">
+              <span class="proj-name">FlightCast</span>
+              <span class="proj-blurb">U.S. domestic arrival-delay prediction from pre-departure features; LightGBM Huber beats linear baselines on 2026 holdout.</span>
+            </a>
+          </li>
+        </ul>
+        <footer class="site-foot">© <span id="year"></span> Ju-Bin Choi · E Split</footer>
+      </main>
+    </div>
+    <script src="../script.js"></script>
+  </body>
+</html>
