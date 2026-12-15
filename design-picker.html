@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Design picker — Ju-Bin Choi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --ink: #12202a;
+        --muted: #4a5a66;
+        --line: rgba(18, 32, 42, 0.12);
+        --bg: #eef2f4;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "IBM Plex Sans", sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+        line-height: 1.5;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 2rem clamp(1rem, 3vw, 2rem) 3rem;
+      }
+      h1 {
+        font-family: "Outfit", sans-serif;
+        font-size: 1.6rem;
+        margin: 0 0 0.4rem;
+        letter-spacing: -0.03em;
+      }
+      .intro { color: var(--muted); max-width: 40rem; margin: 0 0 1.75rem; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 1rem;
+      }
+      a.card {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        border: 1px solid var(--line);
+        background: rgba(255,255,255,0.7);
+        padding: 1.15rem 1.2rem 1.25rem;
+        transition: border-color 0.2s, transform 0.2s;
+      }
+      a.card:hover {
+        border-color: #1a6b6b;
+        transform: translateY(-2px);
+      }
+      .key {
+        font-family: "Outfit", sans-serif;
+        font-weight: 700;
+        font-size: 0.8rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #0b3d4a;
+        margin-bottom: 0.45rem;
+      }
+      .title {
+        font-family: "Outfit", sans-serif;
+        font-weight: 700;
+        font-size: 1.25rem;
+        letter-spacing: -0.02em;
+        margin-bottom: 0.4rem;
+      }
+      .desc { color: var(--muted); font-size: 0.92rem; }
+      .swatch {
+        display: flex;
+        gap: 0.35rem;
+        margin: 0.85rem 0 0.35rem;
+      }
+      .swatch i {
+        width: 1.1rem;
+        height: 1.1rem;
+        display: block;
+        border-radius: 2px;
+      }
+      .note {
+        margin-top: 1.75rem;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      code { font-family: ui-monospace, monospace; color: #0b3d4a; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Full-page design options</h1>
+      <p class="intro">
+        이름 폰트는 전부 <strong>Outfit (E)</strong> 기준. 레이아웃·색·히어로만 다른 네 버전이야.
+        카드 눌러 전체 페이지 보고, 채팅에 <strong>A / B / C / D</strong> 중 하나 보내줘.
+      </p>
+      <div class="grid">
+        <a class="card" href="designs/a.html">
+          <div class="key">A · Atlas</div>
+          <div class="title">Route mist</div>
+          <div class="desc">지금 라이브와 같은 구조. 경로 SVG + 틸 톤. 본 사이트 기본.</div>
+          <div class="swatch">
+            <i style="background:#eef2f4"></i>
+            <i style="background:#1a6b6b"></i>
+            <i style="background:#0b3d4a"></i>
+          </div>
+        </a>
+        <a class="card" href="designs/b.html">
+          <div class="key">B · Blueprint</div>
+          <div class="title">Technical grid</div>
+          <div class="desc">블루프린트 그리드 + 원호. 번호 매긴 프로젝트 리스트.</div>
+          <div class="swatch">
+            <i style="background:#e7eef6"></i>
+            <i style="background:#2a5f9e"></i>
+            <i style="background:#163a66"></i>
+          </div>
+        </a>
+        <a class="card" href="designs/c.html">
+          <div class="key">C · Signal</div>
+          <div class="title">Forest band</div>
+          <div class="desc">왼쪽 세로 밴드 + 여백. 호버 시 살짝 밀리는 리스트.</div>
+          <div class="swatch">
+            <i style="background:#eef3ef"></i>
+            <i style="background:#2f6b52"></i>
+            <i style="background:#1c3d32"></i>
+          </div>
+        </a>
+        <a class="card" href="designs/d.html">
+          <div class="key">D · Horizon</div>
+          <div class="title">Layered sky</div>
+          <div class="desc">지평선 레이어 히어로. 이름 더 크게, 프로젝트는 세로 스택.</div>
+          <div class="swatch">
+            <i style="background:#d8e3ec"></i>
+            <i style="background:#f2f4f6"></i>
+            <i style="background:#4a6b3a"></i>
+          </div>
+        </a>
+      </div>
+      <p class="note">고른 뒤 채팅에 <code>A</code>~<code>D</code>만 보내면 그걸 홈(<code>/</code>)에 올릴게.</p>
+    </div>
+  </body>
+</html>

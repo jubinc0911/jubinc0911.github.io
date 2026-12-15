@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ju-Bin Choi · Design B</title>
+    <link rel="icon" href="../favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="b.css" />
+  </head>
+  <body>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <header class="hero">
+      <div class="hero-visual" aria-hidden="true">
+        <div class="arc"></div>
+        <div class="arc arc-2"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="brand">Ju-Bin Choi</p>
+        <h1>Agents, models, and systems that decide under uncertainty.</h1>
+        <p class="lede">
+          CS student at UIUC. Recent work spans agent benchmarks, fault localization,
+          spoken coaching, and flight delay prediction.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#work">See projects</a>
+          <a class="btn ghost" href="https://github.com/jubinc0911" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="work" class="work">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <p>Five projects from recent courses and research collaborations.</p>
+        </div>
+        <ul class="project-list">
+          <li>
+            <a href="https://github.com/jubinc0911/ReturnOps" target="_blank" rel="noopener">
+              <span class="num">01</span>
+              <span class="proj-name">ReturnOps</span>
+              <span class="proj-blurb">Agent benchmark and ReAct baselines for a simulated retail returns back office — exact ledger grading, tool-using tickets.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/TraceCompass" target="_blank" rel="noopener">
+              <span class="num">02</span>
+              <span class="proj-name">TraceCompass</span>
+              <span class="proj-blurb">Stack-trace–augmented fault localization on SWE-bench: generate fail-to-pass tests, capture execution traces, boost KGCompass recall.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/DialogCoach" target="_blank" rel="noopener">
+              <span class="num">03</span>
+              <span class="proj-name">DialogCoach</span>
+              <span class="proj-blurb">Spoken communication coach with ASR, delivery metrics, and a two-stage LLM judge/improvement loop for interview scenarios.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/ConnectSafe" target="_blank" rel="noopener">
+              <span class="num">04</span>
+              <span class="proj-name">ConnectSafe</span>
+              <span class="proj-blurb">Flight connection risk app on historical delays and minimum connection times — lookup, trip CRUD, and missed-connection queries.</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/jubinc0911/FlightCast" target="_blank" rel="noopener">
+              <span class="num">05</span>
+              <span class="proj-name">FlightCast</span>
+              <span class="proj-blurb">U.S. domestic arrival-delay prediction from pre-departure features; LightGBM Huber beats linear baselines on 2026 holdout.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section id="contact" class="contact">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>Open to research, internships, and collaboration.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:jubinc2@illinois.edu">jubinc2@illinois.edu</a>
+          <a href="https://github.com/jubinc0911" target="_blank" rel="noopener">github.com/jubinc0911</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-foot"><span>© <span id="year"></span> Ju-Bin Choi · B Blueprint</span></footer>
+    <script src="../script.js"></script>
+  </body>
+</html>

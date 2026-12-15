@@ -7,7 +7,7 @@
   --accent: #1a6b6b;
   --accent-deep: #0b3d4a;
   --halo: rgba(26, 107, 107, 0.18);
-  --font-display: "Syne", sans-serif;
+  --font-display: "Outfit", sans-serif;
   --font-body: "IBM Plex Sans", sans-serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -123,9 +123,9 @@ a {
 .brand {
   margin: 0 0 1rem;
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 700;
   font-size: clamp(2.4rem, 7vw, 4.4rem);
-  letter-spacing: -0.04em;
+  letter-spacing: -0.035em;
   line-height: 0.95;
   animation: rise 0.9s var(--ease) 0.15s both;
 }
